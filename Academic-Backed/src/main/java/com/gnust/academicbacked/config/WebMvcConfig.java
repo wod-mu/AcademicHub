@@ -30,7 +30,7 @@ public class WebMvcConfig {
         return new ApiInfoBuilder()
                 .title("学霸到家-微信小程序")
                 .description("后台接口文档")
-                .contact(new Contact("kirami", "https://github.com/wod-mu", "3190332467@qq.com"))
+                .contact(new Contact("kirami", "https://github.com/wod-mu", "<YOUR_EMAIL@qq.com>"))
                 .version("1.0")
                 .build();
     }

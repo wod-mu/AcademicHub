@@ -22,9 +22,9 @@ public class SmsVerifyCodeUtil {
 
     private final String accessKeySecret="<YOUR_ALIYUN_ACCESS_KEY_SECRET>";
 
-    private final String signName="速通互联验证码";
+    private final String signName="<YOUR_SMS_SIGN_NAME>";
 
-    private final String templateCode="100001";
+    private final String templateCode="<YOUR_SMS_TEMPLATE_CODE>";
 
     private final String endpoint="dypnsapi.aliyuncs.com";
 
