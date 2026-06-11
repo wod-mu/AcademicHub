@@ -1,0 +1,176 @@
+{
+	"pages": [{
+			"path": "pages/home/home",
+			"style": {
+				"navigationBarTitleText": "学霸到家"
+			}
+		},
+		{
+			"path": "pages/tutor/tutor",
+			"style": {
+				"navigationBarTitleText": "家教"
+			}
+		},
+		{
+			"path": "pages/message/message",
+			"style": {
+				"navigationBarTitleText": "聊天记录"
+			}
+		},
+		{
+			"path": "pages/my/my",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		}
+	],
+	"subPackages": [{
+		"root": "subpackage",
+		"pages": [{
+				"path": "tutor_detail/tutor_detail",
+				"style": {
+					"navigationBarTitleText": "学霸到家"
+				}
+			},
+			{
+				"path": "post_request/post_request",
+				"style": {
+					"navigationBarTitleText": "填写你的需求"
+				}
+			},
+			{
+				"path": "select_subject/select_subject",
+				"style": {
+					"navigationBarTitleText": "选择科目"
+				}
+			},
+			{
+				"path": "search/search",
+				"style": {
+					"navigationBarTitleText": "搜索"
+				}
+			},
+			{
+				"path" : "post_tutor_info/post_tutor_info",
+				"style" : 
+				{
+					"navigationBarTitleText" : "我的家教信息"
+				}
+			},
+			{
+				"path" : "edit_tutor_info/edit_tutor_info",
+				"style" : 
+				{
+					"navigationBarTitleText" : "编辑家教信息"
+				}
+			},
+			{
+				"path" : "certification/certification",
+				"style" : 
+				{
+					"navigationBarTitleText" : "身份认证"
+				}
+			},
+			{
+				"path" : "login/login",
+				"style" : 
+				{
+					"navigationBarTitleText" : "登入"
+				}
+			},
+			{
+				"path" : "member/member",
+				"style" : 
+				{
+					"navigationBarTitleText" : "我的会员"
+				}
+			},
+			{
+				"path" : "invite/invite",
+				"style" : 
+				{
+					"navigationBarTitleText" : "邀请"
+				}
+			},
+			{
+				"path" : "settings/settings",
+				"style" : 
+				{
+					"navigationBarTitleText" : "设置"
+				}
+			},
+			{
+				"path" : "settings/profile",
+				"style" : 
+				{
+					"navigationBarTitleText" : "个人资料"
+				}
+			},
+			{
+				"path" : "settings/account",
+				"style" : 
+				{
+					"navigationBarTitleText" : "我的账号"
+				}
+			},
+			{
+				"path" : "settings/about",
+				"style" : 
+				{
+					"navigationBarTitleText" : "关于我们"
+				}
+			},
+			{
+				"path" : "settings/privacy",
+				"style" : 
+				{
+					"navigationBarTitleText" : "隐私"
+				}
+			},
+			{
+				"path" : "chat/chat",
+				"style" : 
+				{
+					"navigationBarTitleText" : "聊天页"
+				}
+			}
+		]
+	}],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "学霸到家",
+		"navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#ffffff",
+		"app-plus": {
+			"background": "#ffffff"
+		}
+	},
+	"tabBar": {
+		"selectedColor": "#2979ff",
+		"list": [{
+				"pagePath": "pages/home/home",
+				"text": "广场",
+				"iconPath": "/static/tab_icons/home.png",
+				"selectedIconPath": "/static/tab_icons/home-active.png"
+			},
+			{
+				"pagePath": "pages/tutor/tutor",
+				"text": "家教",
+				"iconPath": "/static/tab_icons/tutor.png",
+				"selectedIconPath": "/static/tab_icons/tutor-active.png"
+			},
+			{
+				"pagePath": "pages/message/message",
+				"text": "消息",
+				"iconPath": "/static/tab_icons/message.png",
+				"selectedIconPath": "/static/tab_icons/message-active.png"
+			},
+			{
+				"pagePath": "pages/my/my",
+				"text": "我的",
+				"iconPath": "/static/tab_icons/mine.png",
+				"selectedIconPath": "/static/tab_icons/mine-active.png"
+			}
+		]
+	}
+}
