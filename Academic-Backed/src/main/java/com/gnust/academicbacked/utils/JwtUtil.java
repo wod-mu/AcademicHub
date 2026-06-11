@@ -17,7 +17,7 @@ import java.util.Map;
 public class JwtUtil {
 
     private Algorithm getAlgorithm() {
-        String secret = "kirami";
+        String secret = "<YOUR_JWT_SECRET>";
         return Algorithm.HMAC256(secret);
     }
 

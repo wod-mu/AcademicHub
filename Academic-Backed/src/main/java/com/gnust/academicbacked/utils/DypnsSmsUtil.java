@@ -21,7 +21,7 @@ public class DypnsSmsUtil {
     public static SendSmsVerifyCodeResponse sendSmsVerifyCode() throws Exception {
         Client client = createClient();
         SendSmsVerifyCodeRequest request = new SendSmsVerifyCodeRequest()
-                .setPhoneNumber("18779149131")
+                .setPhoneNumber("<YOUR_PHONE_NUMBER>")
                 .setSignName("速通互联验证码")
                 .setTemplateCode("100001")
                 .setTemplateParam("{\"code\":\"" + 123456 + "\", \"min\":\"5\"}")
